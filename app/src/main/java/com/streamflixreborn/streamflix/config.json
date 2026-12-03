@@ -3,12 +3,12 @@
     "Netflix (TMDb)",
     "Prime Video (TMDb)",
     "Disney+ (TMDb)",
-    "AnimeBoX",
+    "AnimeWorld",
     "MX Player",
-    "FLiXZO-1",
+    "MovieBox",
     "HdMovie2",
     "CinemaCity",
-    "AnimeBoX-1"
+    "AnimeSalt"
   ],
   "latest_version": "1.0.0",
   "min_version": "1.0.0",
@@ -21,7 +21,7 @@
   "settings_telegram_app_url": "tg://resolve?domain=...",
 
   "watchanimeworld_base_url": "https://watchanimeworld.one",
-  "watchanimeworld_name": "AnimeBoX",
+  "watchanimeworld_name": "AnimeWorld",
   "watchanimeworld_logo": "https://watchanimeworld.top/wp-content/uploads/AW_Smiley.png",
   "watchanimeworld_lang": "hi",
 
@@ -34,8 +34,8 @@
   "mplayer_endpoint_url": "https://d3sgzbosmwirao.cloudfront.net/",
 
   "moviebox_base_url": "https://api3.aoneroom.com",
-  "moviebox_name": "FLiXZO-1",
-  "moviebox_logo": "https://img.icons8.com/color/96/000000/movie.png",
+  "moviebox_name": "MovieBox",
+  "moviebox_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0_CZAjbhZYcAP8xZaKkKMzusCuDl3cJiVG17ViAthac0Xc3nuuQ&s&ec=122332363",
   "moviebox_lang": "hi",
   "moviebox_secret_key_default": "NzZpUmwwN3MweFNOOWpxbUVXQXQ3OUVCSlp1bElRSXNWNjRGWnIyTw==",
   "moviebox_secret_key_alt": "WHFuMm5uTzQxL0w5Mm8xaXVYaFNMSFRiWHZZNFo1Wlo2Mm04bVNMQQ==",
@@ -46,7 +46,7 @@
   "hdmovie2_lang": "hi",
 
   "animesalt_base_url": "https://animesalt.cx",
-  "animesalt_name": "AnimeBoX-1",
+  "animesalt_name": "AnimeSalt",
   "animesalt_logo": "https://assets.simon.com/tenantlogos/32357.png",
   "animesalt_lang": "multi",
 
