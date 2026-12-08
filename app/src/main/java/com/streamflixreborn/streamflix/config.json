@@ -50,6 +50,30 @@
   "animesalt_logo": "https://animesaltapkdownload.com.in/wp-content/uploads/2026/07/anime-salt-apk-downlod-logo.webp",
   "animesalt_lang": "multi",
 
+  "netmirror_base_url": "https://tv.imgcdn.kim/newtv/",
+  "netmirror_requested_with": "NetmirrorNewTV v1.0",
+  "netmirror_user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:130.0) Gecko/20100101 Firefox/130.0 /OS.GatuNewTV v1.0",
+  "netmirror_referer": "https://net89.cc",
+  "netmirror_otp_code": "111111",
+
+  "netflix_name": "Netflix",
+  "netflix_base_url": "https://tv.imgcdn.kim/newtv/",
+  "netflix_logo": "https://tv.imgcdn.kim/newtv/img/nf_logo.png",
+  "netflix_lang": "Multi",
+  "netflix_ott_code": "nf",
+
+  "prime_name": "Prime Video",
+  "prime_base_url": "https://tv.imgcdn.kim/newtv/",
+  "prime_logo": "https://tv.imgcdn.kim/newtv/img/prime_logo.png",
+  "prime_lang": "Multi",
+  "prime_ott_code": "pv",
+
+  "hotstar_name": "Hotstar",
+  "hotstar_base_url": "https://tv.imgcdn.kim/newtv/",
+  "hotstar_logo": "https://tv.imgcdn.kim/newtv/img/hs_logo.png",
+  "hotstar_lang": "Multi",
+  "hotstar_ott_code": "hs",
+
   "awsstream_main_url": "https://z.awstream.net",
   "awsstream_alias_urls": [
     "https://as-cdn21.top",
